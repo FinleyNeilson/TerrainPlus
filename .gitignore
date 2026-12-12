@@ -1,0 +1,27 @@
+# build / IDE / deps (added during machine cleanup)
+node_modules/
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+build/
+cmake-build-*/
+out/
+.vs/
+.idea/
+.cache/
+.dart_tool/
+*.exe
+*.o
+*.obj
+Session.vim
+.DS_Store
+# latex
+*.aux
+*.log
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.out
+*.toc
+!work/res/**/*.obj
